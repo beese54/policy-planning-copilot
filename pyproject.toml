@@ -1,12 +1,12 @@
-[build-system]
+﻿[build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pub_copilot"
+name = "policy_planning_copilot"
 version = "0.1.0"
 requires-python = ">=3.12"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["pub_copilot*"]
+include = ["policy_planning_copilot*"]

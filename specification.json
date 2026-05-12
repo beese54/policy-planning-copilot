@@ -1,4 +1,4 @@
-{
+﻿{
   "project": "PUB Industrial Research Copilot",
   "version": "1.0.0",
   "created": "2026-05-08",
@@ -60,6 +60,6 @@
   "question_bank": {
     "target": 100,
     "required_categories": 15,
-    "output_file": "pub_copilot/question_gen/questions.json"
+    "output_file": "policy_planning_copilot/question_gen/questions.json"
   }
 }

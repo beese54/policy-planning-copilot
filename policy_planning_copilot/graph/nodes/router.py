@@ -1,6 +1,6 @@
-import re
+﻿import re
 
-from pub_copilot.schemas.graph_state import ResearchState
+from policy_planning_copilot.schemas.graph_state import ResearchState
 
 # Patterns that suggest multi-source synthesis is needed → deep track
 _DEEP_PATTERNS = re.compile(

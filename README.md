@@ -1,4 +1,4 @@
-# Policy Planning Copilot
+﻿# Policy Planning Copilot
 
 > AI-powered research assistant that surfaces zero-sum policy trade-offs across 7 strategic mission pillars, with human evaluation tracking and LLM-as-judge calibration. Built for Singapore's PUB water authority.
 
@@ -121,7 +121,7 @@ SYNTHESIS_MODEL=claude-sonnet-4-6
 
 ```
 policy-planning-copilot/
-├── pub_copilot/
+├── policy_planning_copilot/
 │   ├── graph/
 │   │   ├── build.py              # LangGraph state machine
 │   │   └── nodes/
@@ -158,10 +158,10 @@ After collecting human evaluations, run the calibration pipeline to update the j
 
 ```powershell
 # Analyse disagreement patterns and generate few-shot examples
-python -m pub_copilot.evaluation.calibrate
+python -m policy_planning_copilot.evaluation.calibrate
 
 # Re-score the highest-delta runs to validate improvement
-python -m pub_copilot.evaluation.judge --rescore-top 10
+python -m policy_planning_copilot.evaluation.judge --rescore-top 10
 ```
 
 The calibration script mines `human_model_delta` by pillar, identifies the lowest-delta runs as ground-truth examples, and writes them to `few_shot_examples.json`. The judge prompt loads this file automatically on the next run.

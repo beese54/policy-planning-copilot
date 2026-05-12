@@ -1,7 +1,7 @@
-import re
+﻿import re
 
-from pub_copilot.schemas.graph_state import ResearchState
-from pub_copilot.clients import exa_client, firecrawl_client
+from policy_planning_copilot.schemas.graph_state import ResearchState
+from policy_planning_copilot.clients import exa_client, firecrawl_client
 
 _URL_RE = re.compile(r"https?://\S+")
 

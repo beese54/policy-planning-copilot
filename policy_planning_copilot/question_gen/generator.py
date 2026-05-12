@@ -1,8 +1,8 @@
-"""
-Run once to produce pub_copilot/question_gen/questions.json.
+﻿"""
+Run once to produce policy_planning_copilot/question_gen/questions.json.
 
 Usage:
-    python -m pub_copilot.question_gen.generator
+    python -m policy_planning_copilot.question_gen.generator
 
 Requires ANTHROPIC_API_KEY in environment or .env file.
 """
@@ -20,8 +20,8 @@ from pydantic import BaseModel, Field, ValidationError
 from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TextColumn
 
-from pub_copilot.schemas.mission import MissionPillar
-from pub_copilot.question_gen.prompts import (
+from policy_planning_copilot.schemas.mission import MissionPillar
+from policy_planning_copilot.question_gen.prompts import (
     SYSTEM_PROMPT,
     GENERATION_USER_PROMPT,
     GAP_FILL_USER_PROMPT_TEMPLATE,

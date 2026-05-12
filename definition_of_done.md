@@ -1,4 +1,4 @@
-# Definition of Done
+﻿# Definition of Done
 
 ## Phase 1 — Foundations
 
@@ -7,7 +7,7 @@
 - [ ] `ResearchOutput` with empty `trade_offs` raises `ValidationError`
 - [ ] `ResearchOutput` with solution language in `cited_claim` raises `ValidationError`
 - [ ] `ResearchOutput` with `sacrificed_pillar == primary_pillar` raises `ValidationError`
-- [ ] `python -m pub_copilot.question_gen.generator` completes without error
+- [ ] `python -m policy_planning_copilot.question_gen.generator` completes without error
 - [ ] `questions.json` contains exactly 100 entries
 - [ ] All 15 required categories are represented in `questions.json`
 - [ ] Every question has `clashing_pillars` with ≥1 entry distinct from `primary_pillar`
@@ -23,7 +23,7 @@
 
 ## Phase 3 — Evaluation Dashboard + MLflow
 
-- [ ] `streamlit run pub_copilot/dashboard/app.py` launches without error
+- [ ] `streamlit run policy_planning_copilot/dashboard/app.py` launches without error
 - [ ] Question selector populates from `questions.json`
 - [ ] Clicking "Run Research" invokes the compiled graph and renders trade-off cards
 - [ ] Submit button calls `log_research_evaluation()` and displays the MLflow run ID

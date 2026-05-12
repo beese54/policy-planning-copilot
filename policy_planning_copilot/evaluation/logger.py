@@ -1,4 +1,4 @@
-"""
+﻿"""
 MLflow evaluation logger for the PUB Research Copilot.
 Logs human scores, metadata, and full research output as structured MLflow runs.
 """
@@ -12,8 +12,8 @@ from pathlib import Path
 import mlflow
 from dotenv import load_dotenv
 
-from pub_copilot.schemas.mission import ResearchOutput
-from pub_copilot.schemas.evaluation import EvaluationPayload
+from policy_planning_copilot.schemas.mission import ResearchOutput
+from policy_planning_copilot.schemas.evaluation import EvaluationPayload
 
 _ENV_PATH = Path(__file__).resolve().parents[2] / ".env"
 load_dotenv(dotenv_path=_ENV_PATH, override=True)

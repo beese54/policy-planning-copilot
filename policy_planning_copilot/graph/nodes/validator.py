@@ -1,7 +1,7 @@
-from pydantic import ValidationError
+﻿from pydantic import ValidationError
 
-from pub_copilot.schemas.graph_state import ResearchState
-from pub_copilot.schemas.mission import ResearchOutput
+from policy_planning_copilot.schemas.graph_state import ResearchState
+from policy_planning_copilot.schemas.mission import ResearchOutput
 
 
 async def validate_output(state: ResearchState) -> dict:

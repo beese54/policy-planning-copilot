@@ -1,4 +1,4 @@
-"""
+﻿"""
 Graph integration tests using mocked API clients.
 
 Key scenarios verified:
@@ -14,11 +14,11 @@ import asyncio
 import pytest
 from unittest.mock import patch
 
-from pub_copilot.schemas.mission import MissionPillar, RiskLevel
-from pub_copilot.graph.edges import decide_track, decide_after_validation
-from pub_copilot.graph.nodes.router import route_track
-from pub_copilot.graph.nodes.intake import intake
-from pub_copilot.graph.nodes.validator import validate_output
+from policy_planning_copilot.schemas.mission import MissionPillar, RiskLevel
+from policy_planning_copilot.graph.edges import decide_track, decide_after_validation
+from policy_planning_copilot.graph.nodes.router import route_track
+from policy_planning_copilot.graph.nodes.intake import intake
+from policy_planning_copilot.graph.nodes.validator import validate_output
 
 
 # ── Shared fixtures ───────────────────────────────────────────────────────────
@@ -143,7 +143,7 @@ class TestDecideTrack:
 
 class TestDecideAfterValidation:
     def test_success_returns_end(self):
-        from pub_copilot.schemas.mission import ResearchOutput
+        from policy_planning_copilot.schemas.mission import ResearchOutput
         output = ResearchOutput.model_validate(_valid_draft())
         state = _base_state(validated_output=output)
         assert decide_after_validation(state) == "end"
@@ -216,7 +216,7 @@ class TestValidateOutputNode:
 
 class TestFastTrackFlow:
     def test_fast_track_end_to_end(self):
-        from pub_copilot.graph.build import build_graph
+        from policy_planning_copilot.graph.build import build_graph
 
         mock_exa_results = [
             {
@@ -233,10 +233,10 @@ class TestFastTrackFlow:
         ]
 
         with (
-            patch("pub_copilot.clients.exa_client.neural_search", return_value=mock_exa_results),
-            patch("pub_copilot.clients.exa_client.find_similar", return_value=[]),
+            patch("policy_planning_copilot.clients.exa_client.neural_search", return_value=mock_exa_results),
+            patch("policy_planning_copilot.clients.exa_client.find_similar", return_value=[]),
             patch(
-                "pub_copilot.clients.claude_client.synthesize_tradeoffs",
+                "policy_planning_copilot.clients.claude_client.synthesize_tradeoffs",
                 return_value=_valid_draft("fast"),
             ),
         ):
@@ -266,7 +266,7 @@ class TestRetryLoop:
         Second call (retry) returns a valid output.
         Graph should exit with validated_output populated.
         """
-        from pub_copilot.graph.build import build_graph
+        from policy_planning_copilot.graph.build import build_graph
 
         invalid_draft = _valid_draft("fast")
         invalid_draft["trade_offs"] = []
@@ -280,12 +280,12 @@ class TestRetryLoop:
             return _valid_draft("fast")
 
         with (
-            patch("pub_copilot.clients.exa_client.neural_search", return_value=[
+            patch("policy_planning_copilot.clients.exa_client.neural_search", return_value=[
                 {"url": "https://pub.gov.sg/desalination", "title": "T", "score": 0.9,
                  "published_date": None, "highlights": ["fact"], "author": None}
             ]),
-            patch("pub_copilot.clients.exa_client.find_similar", return_value=[]),
-            patch("pub_copilot.clients.claude_client.synthesize_tradeoffs", side_effect=mock_synthesize),
+            patch("policy_planning_copilot.clients.exa_client.find_similar", return_value=[]),
+            patch("policy_planning_copilot.clients.claude_client.synthesize_tradeoffs", side_effect=mock_synthesize),
         ):
             graph = build_graph()
             result = asyncio.run(graph.ainvoke({
@@ -304,18 +304,18 @@ class TestRetryLoop:
 
     def test_exhausted_retries_exits_gracefully(self):
         """Graph exits after max_retries with validated_output=None and errors populated."""
-        from pub_copilot.graph.build import build_graph
+        from policy_planning_copilot.graph.build import build_graph
 
         invalid_draft = _valid_draft("fast")
         invalid_draft["trade_offs"] = []
 
         with (
-            patch("pub_copilot.clients.exa_client.neural_search", return_value=[
+            patch("policy_planning_copilot.clients.exa_client.neural_search", return_value=[
                 {"url": "https://pub.gov.sg", "title": "T", "score": 0.9,
                  "published_date": None, "highlights": ["fact"], "author": None}
             ]),
-            patch("pub_copilot.clients.exa_client.find_similar", return_value=[]),
-            patch("pub_copilot.clients.claude_client.synthesize_tradeoffs", return_value=invalid_draft),
+            patch("policy_planning_copilot.clients.exa_client.find_similar", return_value=[]),
+            patch("policy_planning_copilot.clients.claude_client.synthesize_tradeoffs", return_value=invalid_draft),
         ):
             graph = build_graph()
             result = asyncio.run(graph.ainvoke({

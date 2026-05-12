@@ -1,12 +1,12 @@
-import sys, json, asyncio
+﻿import sys, json, asyncio
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from pub_copilot.graph.build import compiled_graph
+from policy_planning_copilot.graph.build import compiled_graph
 
 idx = int(sys.argv[1]) - 1  # 1-indexed
 questions = json.loads(
-    (Path(__file__).parent / "pub_copilot/question_gen/questions.json").read_text(encoding="utf-8")
+    (Path(__file__).parent / "policy_planning_copilot/question_gen/questions.json").read_text(encoding="utf-8")
 )["questions"]
 q = questions[idx]
 

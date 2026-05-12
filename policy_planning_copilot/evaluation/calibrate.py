@@ -1,4 +1,4 @@
-"""
+﻿"""
 Mines human_model_delta patterns from scored MLflow runs.
 
 Outputs:
@@ -6,7 +6,7 @@ Outputs:
   - few_shot_examples.json: lowest-delta runs formatted as judge calibration examples
 
 Usage:
-    python -m pub_copilot.evaluation.calibrate
+    python -m policy_planning_copilot.evaluation.calibrate
 """
 
 import json

@@ -1,4 +1,4 @@
-"""
+﻿"""
 LangGraph StateGraph assembly for the PUB Research Copilot.
 
 Graph topology:
@@ -15,14 +15,14 @@ Graph topology:
 
 from langgraph.graph import StateGraph, END
 
-from pub_copilot.schemas.graph_state import ResearchState
-from pub_copilot.graph.edges import decide_track, decide_after_validation
-from pub_copilot.graph.nodes.intake import intake
-from pub_copilot.graph.nodes.router import route_track
-from pub_copilot.graph.nodes.fast_track import exa_search, exa_similar
-from pub_copilot.graph.nodes.deep_track import firecrawl_seed, extract_highlights
-from pub_copilot.graph.nodes.synthesizer import fast_synthesize, deep_synthesize
-from pub_copilot.graph.nodes.validator import validate_output
+from policy_planning_copilot.schemas.graph_state import ResearchState
+from policy_planning_copilot.graph.edges import decide_track, decide_after_validation
+from policy_planning_copilot.graph.nodes.intake import intake
+from policy_planning_copilot.graph.nodes.router import route_track
+from policy_planning_copilot.graph.nodes.fast_track import exa_search, exa_similar
+from policy_planning_copilot.graph.nodes.deep_track import firecrawl_seed, extract_highlights
+from policy_planning_copilot.graph.nodes.synthesizer import fast_synthesize, deep_synthesize
+from policy_planning_copilot.graph.nodes.validator import validate_output
 
 
 def build_graph():

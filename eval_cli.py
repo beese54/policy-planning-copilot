@@ -1,4 +1,4 @@
-"""
+﻿"""
 PUB Research Copilot — Terminal Evaluator
 Run: .venv/Scripts/python.exe eval_cli.py [--start N]
 """
@@ -24,12 +24,12 @@ from datetime import datetime, timezone
 from rich.console import Console
 from rich.rule import Rule
 
-from pub_copilot.graph.build import compiled_graph
-from pub_copilot.schemas.mission import ResearchOutput
-from pub_copilot.schemas.evaluation import EvaluationPayload
-from pub_copilot.evaluation.logger import log_research_evaluation
+from policy_planning_copilot.graph.build import compiled_graph
+from policy_planning_copilot.schemas.mission import ResearchOutput
+from policy_planning_copilot.schemas.evaluation import EvaluationPayload
+from policy_planning_copilot.evaluation.logger import log_research_evaluation
 
-QUESTIONS_PATH = Path(__file__).parent / "pub_copilot" / "question_gen" / "questions.json"
+QUESTIONS_PATH = Path(__file__).parent / "policy_planning_copilot" / "question_gen" / "questions.json"
 
 _RISK_COLOUR = {"LOW": "green", "MEDIUM": "yellow", "HIGH": "dark_orange", "CRITICAL": "red"}
 _RISK_DOT    = {"LOW": "🟢",    "MEDIUM": "🟡",     "HIGH": "🟠",          "CRITICAL": "🔴"}

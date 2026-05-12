@@ -1,7 +1,7 @@
-from typing import Literal
+﻿from typing import Literal
 
-from pub_copilot.schemas.graph_state import ResearchState
-from pub_copilot.clients import claude_client
+from policy_planning_copilot.schemas.graph_state import ResearchState
+from policy_planning_copilot.clients import claude_client
 
 
 async def fast_synthesize(state: ResearchState) -> dict:

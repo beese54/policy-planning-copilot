@@ -1,4 +1,4 @@
-# run.ps1 — Start PUB Copilot dashboard + MLflow UI
+﻿# run.ps1 — Start PUB Copilot dashboard + MLflow UI
 # Usage: .\run.ps1
 # Streamlit → http://localhost:8501
 # MLflow UI  → http://localhost:5001
@@ -8,7 +8,7 @@ $ProjectRoot = $PSScriptRoot
 # Launch MLflow UI in a hidden background window
 Write-Host "[1/2] Starting MLflow UI on http://localhost:5001 ..." -ForegroundColor Cyan
 $mlflowExe = "$ProjectRoot\.venv\Scripts\mlflow.exe"
-$dbPath = "C:/Users/allti/AppData/Local/pub_copilot/mlruns.db"
+$dbPath = "C:/Users/allti/AppData/Local/policy_planning_copilot/mlruns.db"
 $mlflowProc = Start-Process `
     -FilePath $mlflowExe `
     -ArgumentList "ui", "--port", "5001", "--host", "127.0.0.1", "--backend-store-uri", "sqlite:///$dbPath", "--workers", "1" `
@@ -32,7 +32,7 @@ $env:PYTHONPATH = $ProjectRoot
 try {
     # Run from project root so load_dotenv() finds .env
     Push-Location $ProjectRoot
-    & "$ProjectRoot\.venv\Scripts\streamlit.exe" run "$ProjectRoot\pub_copilot\dashboard\app.py"
+    & "$ProjectRoot\.venv\Scripts\streamlit.exe" run "$ProjectRoot\policy_planning_copilot\dashboard\app.py"
 } finally {
     Pop-Location
     if (-not $mlflowProc.HasExited) {

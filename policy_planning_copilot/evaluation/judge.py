@@ -1,4 +1,4 @@
-"""
+﻿"""
 LLM-as-judge scorer for the Policy Planning Copilot.
 
 Reads completed MLflow evaluation runs, scores each research output with Claude
@@ -6,8 +6,8 @@ against the same criteria the human evaluator used, then patches model_tradeoff_
 model_relevance_score, and human_model_delta back onto the existing MLflow run.
 
 CLI usage:
-    python -m pub_copilot.evaluation.judge
-    python -m pub_copilot.evaluation.judge --rescore-top 10
+    python -m policy_planning_copilot.evaluation.judge
+    python -m policy_planning_copilot.evaluation.judge --rescore-top 10
 """
 
 import argparse

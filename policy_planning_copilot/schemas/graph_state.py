@@ -1,7 +1,7 @@
-import operator
+﻿import operator
 from typing import Annotated, Optional, TypedDict
 
-from pub_copilot.schemas.mission import ResearchOutput
+from policy_planning_copilot.schemas.mission import ResearchOutput
 
 
 class ResearchState(TypedDict):

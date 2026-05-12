@@ -1,4 +1,4 @@
-"""
+﻿"""
 PUB Industrial Research Copilot — Streamlit Dashboard (Redesigned)
 """
 
@@ -25,10 +25,10 @@ import nest_asyncio
 import streamlit as st
 import streamlit.components.v1 as components
 
-from pub_copilot.graph.build import compiled_graph
-from pub_copilot.schemas.mission import ResearchOutput
-from pub_copilot.schemas.evaluation import EvaluationPayload
-from pub_copilot.evaluation.logger import log_research_evaluation
+from policy_planning_copilot.graph.build import compiled_graph
+from policy_planning_copilot.schemas.mission import ResearchOutput
+from policy_planning_copilot.schemas.evaluation import EvaluationPayload
+from policy_planning_copilot.evaluation.logger import log_research_evaluation
 
 nest_asyncio.apply()
 
@@ -386,7 +386,7 @@ def load_questions() -> list[dict]:
 
 @st.cache_data(ttl=60)
 def _get_evaluated_ids() -> set:
-    from pub_copilot.evaluation.logger import get_evaluated_question_ids
+    from policy_planning_copilot.evaluation.logger import get_evaluated_question_ids
     return get_evaluated_question_ids()
 
 
@@ -698,7 +698,7 @@ def _render_analysis_tab() -> None:
                 )
             with jc2:
                 if st.button("▶ Run LLM Judge", type="primary", key="run_judge_btn", use_container_width=True):
-                    from pub_copilot.evaluation.judge import run_batch_judge
+                    from policy_planning_copilot.evaluation.judge import run_batch_judge
                     with st.spinner(f"Scoring {unscored} runs with Claude…"):
                         try:
                             results = run_batch_judge()

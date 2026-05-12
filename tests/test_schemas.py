@@ -1,5 +1,5 @@
-"""
-Schema correctness tests for pub_copilot.schemas.mission.
+﻿"""
+Schema correctness tests for policy_planning_copilot.schemas.mission.
 
 Tests verify the three invariants that are the system's correctness contract:
   1. ResearchOutput with trade_offs=[] is rejected (system always surfaces trade-offs).
@@ -10,8 +10,8 @@ Tests verify the three invariants that are the system's correctness contract:
 import pytest
 from pydantic import ValidationError
 
-from pub_copilot.schemas.mission import MissionPillar, RiskLevel, TradeOff, ResearchOutput
-from pub_copilot.schemas.evaluation import EvaluationPayload
+from policy_planning_copilot.schemas.mission import MissionPillar, RiskLevel, TradeOff, ResearchOutput
+from policy_planning_copilot.schemas.evaluation import EvaluationPayload
 
 
 # ── Fixtures ──────────────────────────────────────────────────────────────────

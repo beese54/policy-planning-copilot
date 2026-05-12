@@ -1,4 +1,4 @@
-# init.ps1 — Bootstrap PUB Industrial Research Copilot (Windows PowerShell)
+﻿# init.ps1 — Bootstrap PUB Industrial Research Copilot (Windows PowerShell)
 # Run once from the project root: .\init.ps1
 
 $ErrorActionPreference = "Stop"
@@ -44,6 +44,6 @@ Write-Host ""
 Write-Host "Bootstrap complete!" -ForegroundColor Green
 Write-Host "Next steps:" -ForegroundColor Cyan
 Write-Host "  1. Edit .env with your API keys"
-Write-Host "  2. Generate research questions:  python -m pub_copilot.question_gen.generator"
+Write-Host "  2. Generate research questions:  python -m policy_planning_copilot.question_gen.generator"
 Write-Host "  3. Launch everything:            .\run.ps1"
 Write-Host "     (starts Streamlit on :8501 + MLflow UI on :5001 together)"
