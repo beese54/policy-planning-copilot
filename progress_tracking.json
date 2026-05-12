@@ -1,0 +1,46 @@
+{
+  "project": "PUB Industrial Research Copilot",
+  "last_updated": "2026-05-08",
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Foundations",
+      "status": "in_progress",
+      "tasks": [
+        { "id": "1.1", "name": "Project skeleton & __init__ files", "status": "completed" },
+        { "id": "1.2", "name": "schemas/mission.py", "status": "completed" },
+        { "id": "1.3", "name": "schemas/graph_state.py", "status": "completed" },
+        { "id": "1.4", "name": "schemas/evaluation.py", "status": "completed" },
+        { "id": "1.5", "name": "question_gen/prompts.py", "status": "completed" },
+        { "id": "1.6", "name": "question_gen/generator.py", "status": "completed" },
+        { "id": "1.7", "name": "requirements.txt + .env.example + init.ps1", "status": "completed" },
+        { "id": "1.8", "name": "specification.json + definition_of_done.md", "status": "completed" },
+        { "id": "1.9", "name": "tests/test_schemas.py", "status": "in_progress" }
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Research Tracks + LangGraph",
+      "status": "pending",
+      "tasks": [
+        { "id": "2.1", "name": "clients/exa_client.py", "status": "pending" },
+        { "id": "2.2", "name": "clients/firecrawl_client.py", "status": "pending" },
+        { "id": "2.3", "name": "clients/claude_client.py", "status": "pending" },
+        { "id": "2.4", "name": "graph/nodes/ (all 6 nodes)", "status": "pending" },
+        { "id": "2.5", "name": "graph/edges.py", "status": "pending" },
+        { "id": "2.6", "name": "graph/build.py", "status": "pending" },
+        { "id": "2.7", "name": "tests/test_graph.py", "status": "pending" }
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Evaluation Dashboard + MLflow",
+      "status": "pending",
+      "tasks": [
+        { "id": "3.1", "name": "evaluation/logger.py", "status": "pending" },
+        { "id": "3.2", "name": "dashboard/app.py", "status": "pending" },
+        { "id": "3.3", "name": "Automated scoring probe (Phase 3 extension)", "status": "pending" }
+      ]
+    }
+  ]
+}

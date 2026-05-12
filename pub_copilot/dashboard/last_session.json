@@ -1,0 +1,53 @@
+{
+  "output": {
+    "cited_claim": "Schoemaker et al. (2025) find that extending the technical lifetime of coastal protection structures in Singapore beyond the 100-year design-code standard to around 150–200 years is likely beneficial but requires further research, and that Singapore's mean sea levels could rise by up to 1.15 m by 2100 and approximately 2 m by 2150 under the SSP5-8.5 low-confidence scenario (CCRS, 2024).",
+    "source_url": "https://doi.org/10.64697/978-90-835589-7-4_41WC-P1621-cd",
+    "primary_pillar": "SEA_LEVEL_RESILIENCE",
+    "trade_offs": [
+      {
+        "sacrificed_pillar": "NET_ZERO_EMISSIONS",
+        "description": "Committing to large-scale, long-lifetime fixed coastal defences (quay walls, embankments, storm surge barriers designed for 150–200 year horizons) locks in substantial embodied-carbon and operational energy expenditure upfront. Robust decision-making frameworks applied in delta cities such as Rotterdam and New Orleans indicate that oversizing infrastructure early to hedge against high-end SLR scenarios generates higher near-term carbon and energy costs than incremental adaptive pathways, directly conflicting with Singapore's 2045 net-zero target. The discount-rate sensitivity analysis in the Schoemaker et al. study highlights that lower discount rates—consistent with long-lived, fixed assets—increase total lifecycle investment cost and thus the energy and emissions footprint relative to a staged incremental approach.",
+        "risk_profile": "HIGH",
+        "quantitative_estimate": "SLR scenarios range from 1.15 m (2100) to ~2 m (2150) under SSP5-8.5; structure lifetimes of 150–200 years versus the current 100-year design code imply a multi-decade commitment to carbon-intensive concrete and steel infrastructure whose embodied emissions have not yet been quantified for Singapore's coastal archetypes.",
+        "source_url": "https://doi.org/10.64697/978-90-835589-7-4_41WC-P1621-cd"
+      },
+      {
+        "sacrificed_pillar": "FLOOD_MANAGEMENT",
+        "description": "Incremental adaptive pathways—the alternative to fixed long-lifetime defences—defer large capital commitments and preserve optionality under deep uncertainty, but create temporal protection gaps between investment increments. In Rotterdam's Delta Programme and New York's post-Sandy adaptation planning, incremental staging has been shown to leave residual flood exposure during transition periods between successive infrastructure upgrades. For Singapore, where the coastal protection perimeter intersects with the Deep Tunnel Sewerage System drainage catchments and inland retention infrastructure, a phased incremental coastal defence could expose low-lying urban areas to compound coastal-fluvial flooding events during the intervals between staged upgrades, degrading the integrated flood management system.",
+        "risk_profile": "HIGH",
+        "quantitative_estimate": "Under SSP5-8.5, relative SLR of up to 1.15 m by 2100 means that any incremental staging interval of, say, 20–30 years carries residual flood risk during the gap period; exact exceedance probabilities for Singapore's coastal archetypes (revetments, quay walls, embankments) are noted as requiring further feasibility study in Schoemaker et al. (2025).",
+        "source_url": "https://doi.org/10.64697/978-90-835589-7-4_41WC-P1621-cd"
+      },
+      {
+        "sacrificed_pillar": "LOCAL_CATCHMENT",
+        "description": "Fixed, long-lifetime coastal defences such as reclaimed land polders or continuous seawalls alter Singapore's catchment hydrology by reducing tidal prism exchange and modifying drainage gradients into existing reservoirs. Robust coastal protection archetypes that maximise structural reliability—including high embankments and storm surge barriers—physically constrain the integration of new inland catchment extensions or reservoir expansions, since land reclamation geometry and drainage connectivity are fixed at construction. Adaptive incremental pathways maintain greater spatial flexibility to reconfigure catchment boundaries as water demand grows, whereas a single committed fixed-defence perimeter forecloses that optionality.",
+        "risk_profile": "MEDIUM",
+        "quantitative_estimate": "Singapore's coastal protection feasibility studies are ongoing; the area of potential catchment affected by fixed coastal perimeter decisions has not yet been publicly quantified, but the study notes multiple structural archetypes (revetments, quay walls, embankments, storm surge barriers) each with distinct footprint implications.",
+        "source_url": "https://doi.org/10.64697/978-90-835589-7-4_41WC-P1621-cd"
+      },
+      {
+        "sacrificed_pillar": "DESALINATION",
+        "description": "Deep-uncertainty planning frameworks such as Robust Decision Making (RDM) and Dynamic Adaptive Policy Pathways (DAPP), applied in delta cities including Rotterdam, Jakarta, and Ho Chi Minh City, consistently identify energy-intensive backup supply infrastructure as a casualty of large coastal defence capital allocations. If Singapore commits fiscal resources to oversized fixed defences designed for the upper tail of the SLR distribution (up to 2 m by 2150), capital and grid-capacity budgets available for expanding low-carbon desalination capacity (currently ~3.5 kWh/m³) are constrained—particularly given that both infrastructure streams compete for the same green-energy premium on Singapore's constrained grid.",
+        "risk_profile": "MEDIUM",
+        "quantitative_estimate": "Desalination energy intensity of ~3.5 kWh/m³ competes with coastal defence construction and pumping energy on a grid where renewable capacity is limited by Singapore's small land area; no joint cost estimate across the two pillars is currently published.",
+        "source_url": "https://doi.org/10.64697/978-90-835589-7-4_41WC-P1621-cd"
+      }
+    ],
+    "risk_summary": "Schoemaker et al. (2025) frame Singapore's coastal protection decision as a choice among archetypes (revetments, quay walls, embankments, storm surge barriers) evaluated under robust decision-making and adaptive pathways logic, against SLR projections of up to 1.15 m by 2100 and ~2 m by 2150. The central deep-uncertainty tension is that committing to fixed, long-lifetime (150–200 year) defences reduces future regret under high-end SLR but front-loads carbon, capital, and spatial lock-in costs that cut across net-zero, flood management, catchment, and desalination pillars. Incremental adaptive investment preserves optionality and limits near-term emissions but introduces protection gaps and governance complexity between upgrade cycles. Neither strategy dominates across all scenarios; the trade-off space is characterised by irreducible uncertainty about both the rate of SLR and the discount rates applied to long-horizon infrastructure costs.",
+    "research_track": "deep",
+    "confidence_score": 0.74,
+    "query_echo": "What deep-uncertainty planning frameworks have other delta cities used for sea-level rise, and what trade-offs do they expose between commitment to fixed defences and adaptive incremental investment for Singapore's context?"
+  },
+  "question": {
+    "question_id": "Q-100",
+    "question_text": "What deep-uncertainty planning frameworks have other delta cities used for sea-level rise, and what trade-offs do they expose between commitment to fixed defences and adaptive incremental investment for Singapore's context?",
+    "primary_category": "climate_model_uncertainty",
+    "primary_pillar": "SEA_LEVEL_RESILIENCE",
+    "clashing_pillars": [
+      "FLOOD_MANAGEMENT",
+      "NET_ZERO_EMISSIONS"
+    ],
+    "suggested_track": "deep",
+    "difficulty": "high"
+  }
+}

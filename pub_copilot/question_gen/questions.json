@@ -1,0 +1,1162 @@
+{
+  "generated_at": "2026-05-08T04:15:20.845049+00:00",
+  "model": "claude-opus-4-7",
+  "total": 100,
+  "categories_covered": [
+    "climate_model_uncertainty",
+    "cross_ministry_coordination",
+    "deep_tunnel_sewerage_capacity",
+    "desalination_vs_net_zero",
+    "emergency_supply_chain",
+    "flash_flood_prediction_ai",
+    "flood_management_vs_sea_level",
+    "imported_water_vs_geopolitical_risk",
+    "local_catchment_vs_net_zero",
+    "net_zero_2045_pathway",
+    "newwater_vs_public_acceptance",
+    "reservoir_drawdown_drought",
+    "sea_level_vs_desalination_siting",
+    "solar_on_reservoirs_multi_pillar",
+    "water_price_equity"
+  ],
+  "questions": [
+    {
+      "question_id": "Q-001",
+      "question_text": "What is the carbon footprint per cubic metre of water collected from Singapore's local catchments when accounting for pump stations, treatment, and reservoir maintenance, and how does this trade off against net-zero pathway commitments as catchment area expands?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-002",
+      "question_text": "How much additional grid electricity demand would result from expanding catchment coverage from two-thirds to 90% of Singapore's land surface, and what fraction of the 2045 net-zero carbon budget would this consume?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-003",
+      "question_text": "What energy penalties are incurred when treating stormwater runoff with elevated pollutant loads from densely urbanised catchments compared to less developed catchments, and how do these costs compound under net-zero constraints?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS",
+        "FLOOD_MANAGEMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-004",
+      "question_text": "What are the embodied emissions of constructing new variable salinity plants and reservoir infrastructure to expand local catchment yield, and how does this capital carbon compete with the 2045 emissions ceiling?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-005",
+      "question_text": "How does the energy intensity of treating brackish water from estuarine reservoirs like Marina Reservoir compare to freshwater reservoirs, and what trade-off does this create between catchment expansion and emissions?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-006",
+      "question_text": "What are the energy implications of additional aeration and algal bloom management in tropical reservoirs as catchments are intensified, and how do these recurring loads conflict with net-zero?",
+      "primary_category": "local_catchment_vs_net_zero",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-007",
+      "question_text": "What is the marginal kWh-per-cubic-metre cost of each additional desalination plant Singapore commissions, and how does this compound the gap between PUB's energy demand and the 2045 net-zero target?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-008",
+      "question_text": "How much of Singapore's projected 2045 electricity supply would be consumed if desalination scaled to meet 50% of national water demand, and what does this imply for emissions trade-offs?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-009",
+      "question_text": "What is the carbon intensity differential between reverse osmosis desalination and electrodialysis at Singapore's salinity levels, and what trade-off does fuel-mix decarbonisation timing impose on each?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-010",
+      "question_text": "What is the lifecycle emissions profile of brine disposal from Singapore's desalination plants, and how does this compete with marine ecological obligations under net-zero accounting?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-011",
+      "question_text": "How does desalination's baseload electricity demand conflict with the variable output of renewables that Singapore's net-zero pathway depends on?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-012",
+      "question_text": "What carbon penalty results from operating desalination as a drought reserve buffer with low capacity factor, and how does intermittent operation worsen the per-cubic-metre emissions intensity?",
+      "primary_category": "desalination_vs_net_zero",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-013",
+      "question_text": "What does survey evidence reveal about Singaporean public willingness to accept direct potable reuse of NEWater, and what does resistance imply for PUB's ability to scale beyond the current 40% indirect-use ceiling?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "IMPORTED_WATER"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-014",
+      "question_text": "How does the 'yuck factor' documented in international potable reuse studies trade off against the energy savings NEWater offers compared to desalination?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-015",
+      "question_text": "What public communication risks arise if PUB expands NEWater's share of potable supply, and how do these reputational costs trade against reduced reliance on imported water?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "IMPORTED_WATER"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-016",
+      "question_text": "What pricing or labelling trade-offs emerge when NEWater is blended into reservoirs versus delivered directly, and how do they affect public acceptance versus operational cost?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-017",
+      "question_text": "How does declining industrial water demand from semiconductor sector shifts affect NEWater's capacity factor, and what does this imply for the trade-off between scaling NEWater and increasing desalination?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-018",
+      "question_text": "What public perception risks accompany the use of advanced oxidation by-products in NEWater, and how do these concerns constrain expansion that would otherwise reduce import dependency?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "IMPORTED_WATER"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-019",
+      "question_text": "What is the geopolitical exposure profile of Singapore's reliance on the 1962 Johor River Water Agreement post-2061, and what trade-offs does dependency create against autonomous supply pillars?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-020",
+      "question_text": "How have historical droughts in the Johor River basin constrained imported water yield, and what does this reveal about the trade-off between cost-effective imports and supply reliability?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT",
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-021",
+      "question_text": "What is the differential cost per cubic metre between Johor imported water and domestic desalination, and what does this gap imply about the political economy of reducing import reliance?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-022",
+      "question_text": "How does Malaysia's water security stress under climate change reshape the long-term reliability of imported water, and what trade-off does this impose on Singapore's catchment intensification plans?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-023",
+      "question_text": "What treaty contingencies in the 1962 agreement create fiscal versus sovereignty trade-offs, and how do they constrain Singapore's freedom to invest in domestic supply pillars?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "NEWWATER",
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-024",
+      "question_text": "What does the price renegotiation history of the Johor agreement reveal about the diplomatic versus infrastructural trade-offs of continuing imports beyond 2061?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-025",
+      "question_text": "How do drainage canal expansions for flash flood capacity compete for coastal land with seawall and polder construction needed for sea level resilience?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-026",
+      "question_text": "When sea level rise reduces gravity-driven drainage outfall capacity, what trade-off emerges between investing in pumped stormwater discharge versus higher coastal barriers?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-027",
+      "question_text": "What is the budget allocation tension between PUB's Drainage Master Plan upgrades and the Coastal Protection Master Plan, and what is sacrificed when one is prioritised?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-028",
+      "question_text": "How does compound flooding from simultaneous storm surge and intense rainfall expose the limits of treating flood and sea level pillars as separable problems?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-029",
+      "question_text": "What land-use trade-offs arise when retention ponds are required at the same locations being earmarked for elevated coastal infrastructure?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-030",
+      "question_text": "What does international evidence from Rotterdam and Tokyo reveal about the trade-offs of integrating urban drainage with coastal defence, and what is sacrificed in each model?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-031",
+      "question_text": "How do projected sea level rise scenarios constrain candidate sites for new desalination plants on Singapore's coastline, and what trade-off emerges between intake reliability and coastal land scarcity?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-032",
+      "question_text": "What additional capital costs would be incurred to elevate Tuas and Tuaspring desalination intakes against 1.0m sea level rise scenarios, and how does this compete with sea wall investment elsewhere?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-033",
+      "question_text": "What is the structural risk profile for existing desalination plants given a 0.4–1.0m sea level rise band, and what trade-off does this expose between asset hardening and decommissioning?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-034",
+      "question_text": "How does saline intrusion into Singapore's estuarine reservoirs from sea level rise change the energy and treatment profile of intake-adjacent desalination versus reservoir polishing?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-035",
+      "question_text": "What land-reclamation trade-offs are revealed when comparing offshore desalination platforms to coastal plants under sea-level uncertainty?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-036",
+      "question_text": "How does the Long Island reclamation proposal trade off coastal protection with the loss of potential desalination siting and marine intake corridors?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION",
+        "FLOOD_MANAGEMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-037",
+      "question_text": "What is the documented yield of floating solar on Tengeh Reservoir, and how does scaling this technology trade off against reservoir water-quality and biodiversity considerations?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-038",
+      "question_text": "How does floating photovoltaic surface coverage affect reservoir evaporation, dissolved oxygen, and algal dynamics, and what is sacrificed in raw water quality to gain solar capacity?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-039",
+      "question_text": "What fraction of Singapore's reservoir surface would be needed to offset desalination's electricity demand, and what is the catchment yield trade-off implied?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT",
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-040",
+      "question_text": "How does floating solar interact with reservoir flood-buffering capacity during heavy rainfall events, and what risk profile emerges between renewable generation and stormwater management?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-041",
+      "question_text": "What are the lifecycle embodied emissions of floating PV panels versus the operational emissions they offset, and how does this trade-off shift under Singapore's tropical degradation rates?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-042",
+      "question_text": "How do floating solar arrays constrain recreational and ecological uses of reservoirs like Bedok and Lower Seletar, and what public-good trade-offs do these constraints reveal?",
+      "primary_category": "solar_on_reservoirs_multi_pillar",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-043",
+      "question_text": "What is the energy footprint of running AI-based flash flood prediction systems with continuous radar and IoT sensor ingestion, and how does it conflict with PUB's net-zero target?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-044",
+      "question_text": "How do false-positive rates in AI flash flood prediction trade off operational costs against under-warning risks, and what does this imply for staffing the drainage response system?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-045",
+      "question_text": "What is the carbon overhead of training and re-training deep learning urban hydrology models on Singapore-specific data, and how does this compete with energy budgets for water treatment?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-046",
+      "question_text": "What does the limited rare-event training data for catastrophic floods reveal about the trade-off between AI prediction confidence and physical infrastructure investment?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-047",
+      "question_text": "How does dependence on AI flash flood forecasting trade off against catchment-based passive flood retention, and what is sacrificed when prediction substitutes for capacity?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-048",
+      "question_text": "What cybersecurity risks accompany IoT-dense flash flood prediction networks, and how does this exposure trade against the operational responsiveness gains?",
+      "primary_category": "flash_flood_prediction_ai",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-049",
+      "question_text": "What is the design capacity of Singapore's Deep Tunnel Sewerage System Phase 2, and how is this capacity threatened by intensifying rainfall combined with rising sea levels at outfall points?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-050",
+      "question_text": "How does DTSS-driven NEWater feedstock concentration trade off against the system's storm-surge resilience as inflow volumes grow more variable?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NEWWATER",
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-051",
+      "question_text": "What is the energy demand of pumping in DTSS Phase 2, and how does this compete with PUB's net-zero pathway?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS",
+        "NEWWATER"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-052",
+      "question_text": "What overflow scenarios emerge when DTSS capacity is exceeded by extreme rainfall, and what trade-offs do they create between sewer infiltration and downstream NEWater production?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-053",
+      "question_text": "How does saline intrusion into DTSS at coastal sections affect the energy intensity of downstream water reclamation, and what trade-off emerges with sea-level adaptation?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NEWWATER",
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-054",
+      "question_text": "What is the embodied carbon of DTSS Phase 2 construction, and how does it weigh against the operational emissions savings from centralised reclamation?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-055",
+      "question_text": "What reservoir drawdown thresholds historically trigger desalination ramp-up in Singapore, and what energy-cost trade-off does this create during sustained drought?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-056",
+      "question_text": "How did the 2014 and 2016 dry spells expose the trade-off between catchment buffer drawdown and increased reliance on imports and desalination?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "IMPORTED_WATER",
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-057",
+      "question_text": "What ecological cost is incurred when reservoirs are drawn down rapidly in drought, and how does this compete with ensuring continued local catchment yield?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-058",
+      "question_text": "What is the trade-off between maintaining full reservoir levels for drought reserve versus keeping headroom for storm-event flood retention?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-059",
+      "question_text": "How does drought-induced reservoir saline intrusion at Marina Reservoir change the operational trade-off between catchment yield and desalination demand?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-060",
+      "question_text": "What does climate downscaling for Singapore reveal about future drought intensity and duration, and how does this expose the trade-off of using local catchments as the primary reserve buffer?",
+      "primary_category": "reservoir_drawdown_drought",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION",
+        "IMPORTED_WATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-061",
+      "question_text": "How does Singapore's water tariff structure distribute the cost of energy-intensive desalination across household income deciles, and what equity trade-off does aggressive desalination expansion impose?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-062",
+      "question_text": "What share of low-income households' utility bills was driven by the 2017 and 2018 water price hikes, and how does this tension constrain further price-based investment in net-zero infrastructure?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-063",
+      "question_text": "How does cross-subsidy between industrial NEWater and household potable supply create an equity trade-off when industrial demand softens?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-064",
+      "question_text": "What pricing trade-offs emerge between recovering capital costs of coastal protection through a coastal levy versus through the water tariff?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-065",
+      "question_text": "How do U-Save rebates trade off against the price-signal incentive needed to reduce per-capita water demand, and what is sacrificed in demand-management terms?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-066",
+      "question_text": "What equity profile emerges when flood-resilience investment concentrates in high-value commercial districts like Orchard Road, and what is sacrificed for residents in older flood-prone estates?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-067",
+      "question_text": "How does the CMIP6 ensemble spread on Southeast Asian rainfall trends create a planning trade-off between over-investing in drainage and under-protecting against extreme rainfall?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-068",
+      "question_text": "What does the 0.4–1.0m sea level rise band's uncertainty reveal about the trade-off between adaptive pathways and committing to fixed coastal infrastructure now?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT",
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-069",
+      "question_text": "How do uncertainties in monsoon variability reshape the trade-off between catchment-yield reliance and desalination capacity headroom?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-070",
+      "question_text": "What is the cost of overdesign for the highest-emission climate scenario relative to a moderate scenario, and how does this trade off against net-zero capital constraints?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-071",
+      "question_text": "How do regional climate model disagreements on tropical cyclone frequency in the Singapore region affect the trade-off between flood drainage and coastal storm surge defences?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-072",
+      "question_text": "What does the Centre for Climate Research Singapore's V3 projection reveal about uncertainty bounds, and how does this constrain confident allocation of capital across PUB's pillars?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-073",
+      "question_text": "What is the supply chain exposure of Singapore's reverse osmosis membrane imports, and how does this constrain rapid desalination scale-up during emergencies?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "IMPORTED_WATER",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-074",
+      "question_text": "How did COVID-19 supply chain disruptions affect chemical inventories like alum and chlorine for water treatment, and what trade-off emerged between stockpile cost and resilience?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NEWWATER",
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-075",
+      "question_text": "What is the import dependency profile of specialty pumps and high-pressure components for desalination, and how does single-source exposure trade against rapid emergency replacement needs?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-076",
+      "question_text": "How does reliance on imported electricity from Malaysia and the regional grid expose Singapore's water sector to compound supply-chain risks, and what trade-off does this create with energy independence?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION",
+        "IMPORTED_WATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-077",
+      "question_text": "What is the trade-off between maintaining redundant treatment-chemical inventories and the carbon footprint of producing and storing those reserves under net-zero accounting?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-078",
+      "question_text": "How does the lead time for new desalination membrane modules expose Singapore to acute supply risk if multiple plants suffer simultaneous fouling events, and what does this imply for catchment redundancy?",
+      "primary_category": "emergency_supply_chain",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-079",
+      "question_text": "How does PUB's coastal protection mandate intersect with URA land-use planning, and what trade-offs emerge when ministry priorities collide on the same coastline?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT",
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-080",
+      "question_text": "What coordination tensions arise between PUB, EMA, and the Ministry of Trade and Industry when desalination scaling requires grid energy that competes with industrial decarbonisation?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-081",
+      "question_text": "How do MEWR/MSE and MOF capital allocation processes create trade-offs between flood drainage and coastal protection budgets within a single fiscal year?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-082",
+      "question_text": "What inter-agency frictions exist between PUB and NParks over reservoir buffer zones, floating solar, and biodiversity, and what is sacrificed in each pillar?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-083",
+      "question_text": "How does MFA-led diplomacy on the Johor River agreement constrain PUB's domestic supply-mix planning, and what trade-off does this impose on autonomous capacity investment?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-084",
+      "question_text": "What jurisdictional gaps emerge between PUB and BCA on building-level flood-proofing requirements, and what do they imply for the trade-off between centralised drainage capacity and dispersed adaptation?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-085",
+      "question_text": "What is the projected electricity demand of Singapore's water sector by 2045, and how does this constrain the residual carbon budget available to other sectors under net-zero?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-086",
+      "question_text": "How does the timeline mismatch between Singapore's 2050 net-zero national target and PUB's 2045 target create internal trade-offs in capital deployment between desalination and renewable procurement?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-087",
+      "question_text": "What share of PUB's 2045 emissions reduction depends on offsets versus direct reduction, and what trade-off does offset reliance create against operational expansion of energy-intensive pillars?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-088",
+      "question_text": "How does the cost of imported low-carbon electricity via the ASEAN power grid trade off against expanding domestic floating solar to power desalination?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION",
+        "LOCAL_CATCHMENT"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-089",
+      "question_text": "What does the Singapore Green Plan 2030 reveal about interim milestones for water sector decarbonisation, and how do these milestones constrain near-term desalination expansion?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-090",
+      "question_text": "How do biogas recovery yields from Tuas Nexus and Changi WRP trade off against the energy demand of the same NEWater facilities, and what is the residual emissions gap to 2045?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-091",
+      "question_text": "What does Singapore's mangrove and seagrass blue-carbon potential offer toward PUB's 2045 target, and what trade-off does coastal hardening for sea-level resilience impose on these natural offsets?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-092",
+      "question_text": "How does the energy-recovery efficiency ceiling of seawater RO trade against the residual carbon intensity needed to meet 2045, and what does this imply for hard limits on desalination's share of supply?",
+      "primary_category": "net_zero_2045_pathway",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-093",
+      "question_text": "What public acceptance barriers exist for direct potable reuse beyond the current 40%, and how does each percentage point of acceptance trade off against avoided desalination emissions?",
+      "primary_category": "newwater_vs_public_acceptance",
+      "primary_pillar": "NEWWATER",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-094",
+      "question_text": "How does projected land scarcity by 2050 constrain expansion of both new reservoirs and desalination plants, and what is the zero-sum trade-off between these supply pillars?",
+      "primary_category": "sea_level_vs_desalination_siting",
+      "primary_pillar": "DESALINATION",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT",
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-095",
+      "question_text": "What trade-off arises between using the Marina Barrage for flood control versus its role as a freshwater catchment, particularly during compound storm-surge and rainfall events?",
+      "primary_category": "flood_management_vs_sea_level",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT",
+        "SEA_LEVEL_RESILIENCE"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    },
+    {
+      "question_id": "Q-096",
+      "question_text": "How do increased rainfall intensity scenarios stress DTSS Phase 2 and trigger the need for separate stormwater handling, and what trade-off does this expose for NEWater feedstock concentration?",
+      "primary_category": "deep_tunnel_sewerage_capacity",
+      "primary_pillar": "FLOOD_MANAGEMENT",
+      "clashing_pillars": [
+        "NEWWATER"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-097",
+      "question_text": "What does the price elasticity of household water demand reveal about the trade-off between using tariffs for demand management versus protecting low-income equity?",
+      "primary_category": "water_price_equity",
+      "primary_pillar": "LOCAL_CATCHMENT",
+      "clashing_pillars": [
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-098",
+      "question_text": "What inter-ministry coordination challenges arise between PUB and NEA on emissions reporting boundaries for water-sector activities, and what does this imply for net-zero accountability trade-offs?",
+      "primary_category": "cross_ministry_coordination",
+      "primary_pillar": "NET_ZERO_EMISSIONS",
+      "clashing_pillars": [
+        "DESALINATION",
+        "NEWWATER"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "medium"
+    },
+    {
+      "question_id": "Q-099",
+      "question_text": "How does the historical reliability of the Linggiu Reservoir during regional droughts expose the limits of imported water as a hedge against domestic catchment shortfalls?",
+      "primary_category": "imported_water_vs_geopolitical_risk",
+      "primary_pillar": "IMPORTED_WATER",
+      "clashing_pillars": [
+        "LOCAL_CATCHMENT",
+        "DESALINATION"
+      ],
+      "suggested_track": "fast",
+      "difficulty": "low"
+    },
+    {
+      "question_id": "Q-100",
+      "question_text": "What deep-uncertainty planning frameworks have other delta cities used for sea-level rise, and what trade-offs do they expose between commitment to fixed defences and adaptive incremental investment for Singapore's context?",
+      "primary_category": "climate_model_uncertainty",
+      "primary_pillar": "SEA_LEVEL_RESILIENCE",
+      "clashing_pillars": [
+        "FLOOD_MANAGEMENT",
+        "NET_ZERO_EMISSIONS"
+      ],
+      "suggested_track": "deep",
+      "difficulty": "high"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "project": "PUB Industrial Research Copilot",
+  "version": "1.0.0",
+  "created": "2026-05-08",
+  "mission": "Trade-off engine for Singapore's National Water Agency. Surfaces zero-sum conflicts in water engineering and policy decisions. Never resolves trade-offs unless explicitly asked.",
+  "tech_stack": {
+    "orchestration": "LangGraph >= 0.2.0",
+    "fast_search": "Exa.ai neural search (sub-200ms target)",
+    "deep_crawl": "Firecrawl async multi-step crawls",
+    "llm": "Anthropic claude-opus-4-7 / claude-sonnet-4-6",
+    "validation": "Pydantic v2",
+    "evaluation": "MLflow >= 2.13.0",
+    "dashboard": "Streamlit >= 1.35.0"
+  },
+  "mission_pillars": [
+    "LOCAL_CATCHMENT",
+    "IMPORTED_WATER",
+    "NEWWATER",
+    "DESALINATION",
+    "FLOOD_MANAGEMENT",
+    "SEA_LEVEL_RESILIENCE",
+    "NET_ZERO_EMISSIONS"
+  ],
+  "research_tracks": {
+    "fast": {
+      "description": "Exa neural search + findSimilar for near-instant semantic answers",
+      "latency_target_ms": 200,
+      "use_when": "Simple factual trade-off queries, single-pillar focus"
+    },
+    "deep": {
+      "description": "Firecrawl multi-step async crawl + token-efficient highlight extraction",
+      "use_when": "Multi-source synthesis, complex cross-pillar scenarios"
+    }
+  },
+  "api_contracts": {
+    "ResearchOutput": {
+      "cited_claim": "str (min 10 chars, no solution language)",
+      "source_url": "str (must match ^https?://)",
+      "primary_pillar": "MissionPillar enum",
+      "trade_offs": "list[TradeOff] (min 1 — invariant: zero trade-offs is invalid)",
+      "risk_summary": "str (min 30 chars)",
+      "research_track": "Literal['fast', 'deep']",
+      "confidence_score": "float [0.0, 1.0]",
+      "query_echo": "str"
+    },
+    "TradeOff": {
+      "sacrificed_pillar": "MissionPillar (must differ from primary_pillar)",
+      "description": "str (min 20 chars)",
+      "risk_profile": "RiskLevel enum (LOW|MEDIUM|HIGH|CRITICAL)",
+      "quantitative_estimate": "Optional[str]"
+    },
+    "EvaluationPayload": {
+      "tradeoff_accuracy_score": "Optional[int] ge=1 le=5",
+      "context_relevance_score": "Optional[int] ge=1 le=5",
+      "model_tradeoff_score": "Optional[float] [0.0, 1.0] (Phase 3)",
+      "model_relevance_score": "Optional[float] [0.0, 1.0] (Phase 3)"
+    }
+  },
+  "mlflow_experiment": "pub_research_alignment",
+  "question_bank": {
+    "target": 100,
+    "required_categories": 15,
+    "output_file": "pub_copilot/question_gen/questions.json"
+  }
+}

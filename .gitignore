@@ -1,0 +1,33 @@
+# Personal drafts and design assets -- never commit
+linkedin_draft.txt
+design/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# MLflow local store
+mlruns/
+*.db
+
+# Streamlit
+.streamlit/
+
+# Claude Code tool files
+.claude/
+
+# Test cache
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

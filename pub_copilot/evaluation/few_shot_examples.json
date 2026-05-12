@@ -1,0 +1,47 @@
+[
+  {
+    "question": "What pricing or labelling trade-offs emerge when NEWater is blended into reservoirs versus delivered directly, and how do they affect public acceptance versus operational cost?",
+    "pillar": "NEWWATER",
+    "research_track": "deep",
+    "key_output_excerpt": "NEWater's public acceptance in Singapore has historically been shaped by institutional narratives that reframed recycled drinking water away from the 'yuck factor', with reservoir blending serving as a psychological buffer that indirectly routes reclaimed water through a natural environmental step b | Trade-off → NET_ZERO_EMISSIONS — Blending NEWater into reservoirs before redistribution introduces an additional treatment and pumping cycle — water is purified to NEWater standard, p (HIGH)",
+    "correct_tradeoff_accuracy": 0.75,
+    "correct_context_relevance": 0.5,
+    "reasoning": "Human scored TA 4.0/5 (→ 0.75), LLM scored 0.72 — delta=0.030. Human scored CR 3.0/5 (→ 0.50), LLM scored 0.78."
+  },
+  {
+    "question": "What is the lifecycle emissions profile of brine disposal from Singapore's desalination plants, and how does this compete with marine ecological obligations under net-zero accounting?",
+    "pillar": "DESALINATION",
+    "research_track": "deep",
+    "key_output_excerpt": "Reverse osmosis desalination generates concentrated brine as a byproduct at roughly double the salinity of seawater, and the energy intensity of Singapore's desalination operations is approximately 3.5 kWh per cubic metre, contributing to emissions that must be accounted for under net-zero framework | Trade-off → NET_ZERO_EMISSIONS — Brine disposal from reverse osmosis plants requires energy-intensive pre-treatment, dilution pumping, and outfall infrastructure. The full lifecycle e (HIGH)",
+    "correct_tradeoff_accuracy": 0.5,
+    "correct_context_relevance": 0.0,
+    "reasoning": "Human scored TA 3.0/5 (→ 0.50), LLM scored 0.55 — delta=0.050. Human scored CR 1.0/5 (→ 0.00), LLM scored 0.50."
+  },
+  {
+    "question": "How does projected land scarcity by 2050 constrain expansion of both new reservoirs and desalination plants, and what is the zero-sum trade-off between these supply pillars?",
+    "pillar": "DESALINATION",
+    "research_track": "deep",
+    "key_output_excerpt": "In land-constrained countries, the global demand for desalinated water is increasing at a remarkable rate, and in a future with increasing demand for water and low-carbon electricity, an interesting ecological dilemma emerges between desalination expansion and preservation of open space. | Trade-off → LOCAL_CATCHMENT — Singapore's land area of approximately 733 km² is finite and projected to face intensifying competition by 2050. Expanding reservoir catchment network (HIGH)",
+    "correct_tradeoff_accuracy": 0.75,
+    "correct_context_relevance": 0.75,
+    "reasoning": "Human scored TA 4.0/5 (→ 0.75), LLM scored 0.82 — delta=0.070. Human scored CR 4.0/5 (→ 0.75), LLM scored 0.85."
+  },
+  {
+    "question": "What is the marginal kWh-per-cubic-metre cost of each additional desalination plant Singapore commissions, and how does this compound the gap between PUB's energy demand and the 2045 net-zero target?",
+    "pillar": "DESALINATION",
+    "research_track": "deep",
+    "key_output_excerpt": "Desalinated water is more energy-intensive and costly than NEWater and imported water, and PUB is commissioning a sixth desalination plant that will introduce the latest proven technologies to reduce production costs, though desalination remains a weather-resilient but inherently energy-intensive so | Trade-off → NET_ZERO_EMISSIONS — Each additional desalination plant commissioned by PUB carries a baseline energy intensity of approximately 3.5 kWh/m³ via reverse osmosis — a figure  (HIGH)",
+    "correct_tradeoff_accuracy": 0.75,
+    "correct_context_relevance": 0.25,
+    "reasoning": "Human scored TA 4.0/5 (→ 0.75), LLM scored 0.82 — delta=0.070. Human scored CR 2.0/5 (→ 0.25), LLM scored 0.78."
+  },
+  {
+    "question": "How does the energy intensity of treating brackish water from estuarine reservoirs like Marina Reservoir compare to freshwater reservoirs, and what trade-off does this create between catchment expansion and emissions?",
+    "pillar": "LOCAL_CATCHMENT",
+    "research_track": "deep",
+    "key_output_excerpt": "Marina Reservoir, with a catchment area of 10,000 ha and a surface body area of 240 hectares, is Singapore's 15th reservoir and supplies 10% of national demand, yet its estuarine origins mean raw water contains elevated salinity and pollutant loads compared to inland freshwater reservoirs, requiring | Trade-off → NET_ZERO_EMISSIONS — Estuarine reservoirs such as Marina collect water from highly urbanised, low-lying catchments where salinity intrusion and non-point source pollutant  (HIGH)",
+    "correct_tradeoff_accuracy": 0.75,
+    "correct_context_relevance": 0.75,
+    "reasoning": "Human scored TA 4.0/5 (→ 0.75), LLM scored 0.82 — delta=0.070. Human scored CR 4.0/5 (→ 0.75), LLM scored 0.85."
+  }
+]
